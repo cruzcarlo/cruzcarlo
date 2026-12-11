@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SmartPlant Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <header class="header">
+            <div>
+                <p class="eyebrow">IOT PLANT MONITORING</p>
+                <h1>SmartPlant 🌱</h1>
+                <p class="subtitle">
+                    Smart soil moisture monitoring system
+                </p>
+            </div>
+
+            <div id="connection-status" class="status-badge">
+                Connecting...
+            </div>
+        </header>
+
+        <main>
+
+            <section class="welcome">
+                <h2>Plant Overview</h2>
+                <p>Monitor your plant's condition in real time.</p>
+            </section>
+
+            <section class="cards">
+
+                <article class="card">
+                    <div class="card-heading">
+                        <span>💧</span>
+                        <span>Soil Moisture</span>
+                    </div>
+
+                    <h2 id="moisture-value">--%</h2>
+                    <p>Current moisture level</p>
+
+                    <div class="progress-track">
+                        <div id="moisture-bar"
+                             class="progress-fill"></div>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <div class="card-heading">
+                        <span>🚰</span>
+                        <span>Water Pump</span>
+                    </div>
+
+                    <h2 id="pump-value">--</h2>
+                    <p id="pump-description">Waiting for data</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-heading">
+                        <span>⚙️</span>
+                        <span>System Status</span>
+                    </div>
+
+                    <h2 id="system-value">--</h2>
+                    <p id="system-description">Waiting for data</p>
+                </article>
+
+                <article class="card">
+                    <div class="card-heading">
+                        <span>🕒</span>
+                        <span>Last Updated</span>
+                    </div>
+
+                    <h2 class="time-value" id="updated-at">--</h2>
+                    <p>Latest database reading</p>
+                </article>
+
+            </section>
+
+<section class="history-panel">
+
+    <div class="history-heading">
+        <div>
+            <h2>Soil Moisture History</h2>
+            <p>Historical moisture readings for the last 30 days.</p>
+        </div>
+
+        <span class="history-label">30 DAYS</span>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="moisture-history-chart"></canvas>
+    </div>
+
+    <p id="history-message">
+        Loading historical readings...
+    </p>
+
+</section>
+
+            <div id="demo-notice" class="demo-notice" hidden>
+                Demonstration data is currently displayed.
+                Waiting for actual ESP32 readings.
+            </div>
+
+        </main>
+
+        <footer>
+            <p>SmartPlant IoT Monitoring System</p>
+            <p>Team Project | ITELECTIVE 3</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,231 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f3f7f2;
+    color: #26352a;
+}
+
+.dashboard {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 45px;
+}
+
+.eyebrow {
+    color: #53875b;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.subtitle,
+.welcome p {
+    color: #748078;
+}
+
+.status-badge {
+    background: #fff1d6;
+    color: #95620d;
+    padding: 11px 17px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status-badge.online {
+    background: #dff5e4;
+    color: #26743a;
+}
+
+.status-badge.offline {
+    background: #fde5e5;
+    color: #a32e2e;
+}
+
+.welcome {
+    margin-bottom: 22px;
+}
+
+.welcome h2 {
+    margin-bottom: 8px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 27px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.card-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #718078;
+    font-size: 15px;
+    margin-bottom: 23px;
+}
+
+.card h2 {
+    font-size: 36px;
+    margin-bottom: 9px;
+    color: #315c3a;
+}
+
+.card .time-value {
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #89938c;
+}
+
+.progress-track {
+    width: 100%;
+    height: 9px;
+    background: #e7eee8;
+    border-radius: 20px;
+    margin-top: 23px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #4c9860;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+.demo-notice {
+    margin-top: 24px;
+    padding: 14px;
+    background: #fff5dc;
+    color: #805b16;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 55px;
+    padding-top: 20px;
+    border-top: 1px solid #dce5dd;
+    text-align: center;
+    color: #89938c;
+    font-size: 12px;
+    line-height: 2;
+}
+
+@media (max-width: 650px) {
+    .dashboard {
+        padding: 25px 16px;
+    }
+
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .header h1 {
+        font-size: 30px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =====================================
+   SOIL MOISTURE HISTORY CHART
+===================================== */
+
+.history-panel {
+    background: white;
+    padding: 30px;
+    margin-top: 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+}
+
+.history-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.history-heading h2 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.history-heading p {
+    color: #89938c;
+    font-size: 13px;
+}
+
+.history-label {
+    background: #e5f2e7;
+    color: #315c3a;
+    padding: 9px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.chart-container {
+    position: relative;
+    height: 320px;
+    width: 100%;
+}
+
+#history-message {
+    color: #89938c;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+
+    .history-panel {
+        padding: 20px;
+    }
+
+    .history-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .chart-container {
+        height: 260px;
+    }
+
+}
